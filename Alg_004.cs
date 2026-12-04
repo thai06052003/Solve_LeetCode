@@ -5,21 +5,19 @@ public class Alg_004
         int size1 = nums1.Length;
         int size2 = nums2.Length;
 
-        int[] nums3 = [];
+        HashSet<int> tmp = new HashSet<int>();
 
-        var a = Math.Min(nums3[0]);
+        if (0 < size1 && size1 <= 1000)
+        {
+            tmp.Add(nums1[0]);
+            tmp.Add(nums1[size1 - 1]);
+        }
+        if (0 < size2 && size2 <= 1000)
+        {
+            tmp.Add(nums2[0]);
+            tmp.Add(nums2[size2 - 1]);
+        }
 
-        // if (size1 <= 0)
-        //     return nums2[0];
-
-
-        //     Span<int> tmp = new Span<int>();
-        //     var min = Math.Min(nums1[0], nums2[0], nums1[size1 - 1], nums2[size2 - 1])
-
-        //     var
-
-        //     return (tmp[0] + tmp[3]) / (double)2.0;
-
-        return 0;
+        return (tmp.Max() + tmp.Min()) / 2.0;
     }
 }
