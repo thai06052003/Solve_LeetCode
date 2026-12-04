@@ -2,7 +2,7 @@
 {
     public static void Main(string[] args)
     {
-        var sln = new Alg_003().MySolution("1R1T7");
+        var sln = new Alg_003().BestSolution("1R1T7");
         Console.Write(sln);
     }
 }
